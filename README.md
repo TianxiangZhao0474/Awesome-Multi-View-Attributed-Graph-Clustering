@@ -96,6 +96,8 @@ Multi-view attributed graph clustering aims to partition a set of nodes into mea
 
 Download all datasets from [Google Drive](https://drive.google.com/drive/folders/1sXqvqqGtV3f0f5ER4Vx9sRWzniD4imX2?usp=drive_link), or download individual datasets using the links in the table below. Dataset sources are provided in the **Reference** column. If you use these datasets, please cite the corresponding papers to acknowledge their contributions.
 
+### Multi-Relational Graph Datasets
+
 | Dataset | Nodes | Features | Classes | Views | Download | Reference |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---|
 | ACM | 3,025 | 1,870 | 3 | 2 | [ACM.zip](https://drive.google.com/file/d/1bSk9JCLjebHeDQUBetP_tzNt3SKBTvq3/view?usp=sharing) | [Heterogeneous Graph Attention Network](https://github.com/Jhy1993/HAN#datasets) |
