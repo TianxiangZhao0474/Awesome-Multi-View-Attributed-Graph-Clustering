@@ -9,7 +9,11 @@ This repository brings together representative and recent methods to help resear
 
 Multi-view graph clustering aims to partition a shared set of nodes into meaningful groups by jointly exploiting information from multiple graph views and node attributes, without using ground-truth labels for training. Different views capture complementary relationships or structural perspectives among the same nodes.
 
-This collection focuses on the multi-relational setting, where multiple graph structures describe different relations over a common node set. Node attributes may be shared across views or be view-specific. The goal is to integrate consistent and complementary information across views to obtain a unified clustering result.
+<p align="center">
+  <img src="./assets/Multi-View  Multi-Relational.png"
+       width="95%"
+       alt="Multi-Relational Graph Clustering">
+</p>
 
 ---
 
