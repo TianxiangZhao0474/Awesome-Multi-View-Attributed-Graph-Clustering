@@ -46,3 +46,17 @@ This collection focuses on the multi-relational setting, where multiple graph st
 | 2021 | **Multi-view Contrastive Graph Clustering (MCGC)** | NeurIPS | [Link](https://proceedings.neurips.cc/paper/2021/hash/10c66082c124f8afe3df4886f5e516e0-Abstract.html) | [Link](https://github.com/Panern/MCGC) |
 | 2021 | **Graph Filter-based Multi-view Attributed Graph Clustering (MvAGC)** | IJCAI | [Link](https://ijcai.org/proceedings/2021/375) | [Link](https://github.com/sckangz/MvAGC) |
 | 2020 | **One2Multi Graph Autoencoder for Multi-view Graph Clustering (O2MAC)** | WWW | [Link](https://doi.org/10.1145/3366423.3380079) | [Link](https://github.com/googlebaba/WWW2020-O2MAC) |
+
+### Other Related Papers
+
+| Year | Title | Venue | Paper | Code |
+|:---:|:---|:---:|:---:|:---:|
+| 2022 | **Deep Graph Clustering via Dual Correlation Reduction (DCRN)** | AAAI | [Link](https://ojs.aaai.org/index.php/AAAI/article/view/20726) | [Link](https://github.com/yueliu1999/DCRN) |
+| 2021 | **Attention-driven Graph Clustering Network (AGCN)** | ACM MM | [Link](https://doi.org/10.1145/3474085.3475276) | [Link](https://github.com/ZhihaoPENG-CityU/MM21---AGCN) |
+| 2020 | **Structural Deep Clustering Network (SDCN)** | WWW | [Link](https://doi.org/10.1145/3366423.3380214) | [Link](https://github.com/bdy9527/SDCN) |
+| 2020 | **Adaptive Graph Encoder for Attributed Graph Embedding (AGE)** | KDD | [Link](https://arxiv.org/abs/2007.01594) | [Link](https://github.com/thunlp/AGE) |
+| 2019 | **Attributed Graph Clustering: A Deep Attentional Embedding Approach (DAEGC)** | IJCAI | [Link](https://www.ijcai.org/proceedings/2019/509) | [Link](https://github.com/Tiger101010/DAEGC) |
+| 2019 | **Deep Graph Infomax (DGI)** | ICLR | [Link](https://arxiv.org/abs/1809.10341) | [Link](https://github.com/PetarV-/DGI) |
+| 2018 | **Adversarially Regularized Graph Autoencoder for Graph Embedding (ARGA / ARVGA)** | IJCAI | [Link](https://www.ijcai.org/proceedings/2018/362) | [Link](https://github.com/TrustAGI-Lab/ARGA) |
+| 2016 | **Variational Graph Auto-Encoders (GAE / VGAE)** | NeurIPS Workshop | [Link](https://arxiv.org/abs/1611.07308) | [Link](https://github.com/tkipf/gae) |
+| 2015 | **LINE: Large-scale Information Network Embedding (LINE)** | WWW | [Link](https://doi.org/10.1145/2736277.2741093) | [Link](https://github.com/tangjianpku/LINE) |
