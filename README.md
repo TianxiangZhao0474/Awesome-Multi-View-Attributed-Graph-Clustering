@@ -69,24 +69,26 @@ Multi-view Attributed graph clustering aims to partition a shared set of nodes i
 
 Download all datasets from [Google Drive](https://drive.google.com/drive/folders/1sXqvqqGtV3f0f5ER4Vx9sRWzniD4imX2?usp=drive_link), or download individual datasets using the links in the table below.
 
-| Dataset | Nodes | Features | Classes | Views | Download |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| ACM | 3,025 | 1,870 | 3 | 2 | [ACM.zip](https://drive.google.com/file/d/1bSk9JCLjebHeDQUBetP_tzNt3SKBTvq3/view?usp=sharing) |
-| DBLP | 4,057 | 334 | 4 | 3 | [DBLP.zip](https://drive.google.com/file/d/16AhoMr9kiQiA3IxI7-96KheUTd-prwna/view?usp=sharing) |
-| IMDB | 4,780 | 1,232 | 3 | 3 | [IMDB.zip](https://drive.google.com/file/d/1iC2dQHF7Jcp5KAVLAz8vVLqiU9Yxt9Re/view?usp=sharing) |
-| Amazon | 7,621 | 2,000 | 4 | 3 | [Amazon.zip](https://drive.google.com/file/d/1i7l99nj-_5b-mb3DnAxyR9d26GsH86qO/view?usp=sharing) |
-| MAG-5 | 16,097 | 128 | 5 | 2 | [MAG-5.zip](https://drive.google.com/file/d/1-MUioTWdlr7m9vpudpRj6hdSH4e2kVet/view?usp=sharing) |
-| Texas | 183 | 1,703 | 5 | 2<sup>*</sup> | [Texas.zip](https://drive.google.com/file/d/1ASqFsnj9wics4iNHWibMM-jxbx9-0yon/view?usp=sharing) |
-| Chameleon | 2,277 | 2,325 | 5 | 2<sup>*</sup> | [Chameleon.zip](https://drive.google.com/file/d/1Sx2PdYChNo7KttNXiLuFyYeFaECzI2QC/view?usp=sharing) |
-| Wisconsin | 251 | 1,703 | 5 | 2<sup>*</sup> | [Wisconsin.zip](https://drive.google.com/file/d/17xGuvbl7wldQDSp9WA3XKiY_qVsHjaJM/view?usp=sharing) |
-| ACM-Hete (r = 0.00) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.00.zip](https://drive.google.com/file/d/1UGC4n4Gg4SMsuAOUR2sdCKzbsBDjTpd8/view?usp=sharing) |
-| ACM-Hete (r = 0.10) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.10.zip](https://drive.google.com/file/d/1ZpH1_tXShuR5SLfNllJNAdHDe5nC2Asv/view?usp=sharing) |
-| ACM-Hete (r = 0.20) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.20.zip](https://drive.google.com/file/d/1_RmjhAAYlnIJIf6RdWkSQGYWFhSYdOTm/view?usp=sharing) |
-| ACM-Hete (r = 0.30) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.30.zip](https://drive.google.com/file/d/1UQo8HfvxFXT8KxhSERBL5JBs11qBCsSY/view?usp=sharing) |
-| ACM-Hete (r = 0.40) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.40.zip](https://drive.google.com/file/d/1IbviFFTus6UfrZhLEM6oENtc6xKuDA8q/view?usp=sharing) |
-| ACM-Hete (r = 0.50) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.50.zip](https://drive.google.com/file/d/1Sbun-ptzRk1tgVfou3FyNNn59d7FvUtH/view?usp=sharing) |
+| Dataset | Nodes | Features | Classes | Views | Download | Reference |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---|
+| ACM | 3,025 | 1,870 | 3 | 2 | [ACM.zip](https://drive.google.com/file/d/1bSk9JCLjebHeDQUBetP_tzNt3SKBTvq3/view?usp=sharing) | [Heterogeneous Graph Attention Network](https://github.com/Jhy1993/HAN#datasets) |
+| DBLP | 4,057 | 334 | 4 | 3 | [DBLP.zip](https://drive.google.com/file/d/16AhoMr9kiQiA3IxI7-96KheUTd-prwna/view?usp=sharing) | [Heterogeneous Graph Attention Network](https://github.com/Jhy1993/HAN#datasets) |
+| IMDB | 4,780 | 1,232 | 3 | 3 | [IMDB.zip](https://drive.google.com/file/d/1iC2dQHF7Jcp5KAVLAz8vVLqiU9Yxt9Re/view?usp=sharing) | [Heterogeneous Graph Attention Network](https://github.com/Jhy1993/HAN#datasets) |
+| Amazon | 7,621 | 2,000 | 4 | 3 | [Amazon.zip](https://drive.google.com/file/d/1i7l99nj-_5b-mb3DnAxyR9d26GsH86qO/view?usp=sharing) | [Unsupervised Attributed Multiplex Network Embedding](https://github.com/pcy1302/DMGI) |
+| MAG-5 | 16,097 | 128 | 5 | 2 | [MAG-5.zip](https://drive.google.com/file/d/1-MUioTWdlr7m9vpudpRj6hdSH4e2kVet/view?usp=sharing) | — |
+| Texas | 183 | 1,703 | 5 | 2<sup>*</sup> | [Texas.zip](https://drive.google.com/file/d/1ASqFsnj9wics4iNHWibMM-jxbx9-0yon/view?usp=sharing) | [Geom-GCN: Geometric Graph Convolutional Networks](https://github.com/bingzhewei/geom-gcn/tree/master/new_data/texas) |
+| Chameleon | 2,277 | 2,325 | 5 | 2<sup>*</sup> | [Chameleon.zip](https://drive.google.com/file/d/1Sx2PdYChNo7KttNXiLuFyYeFaECzI2QC/view?usp=sharing) | [Geom-GCN: Geometric Graph Convolutional Networks](https://github.com/bingzhewei/geom-gcn/tree/master/new_data/chameleon) |
+| Wisconsin | 251 | 1,703 | 5 | 2<sup>*</sup> | [Wisconsin.zip](https://drive.google.com/file/d/17xGuvbl7wldQDSp9WA3XKiY_qVsHjaJM/view?usp=sharing) | [Geom-GCN: Geometric Graph Convolutional Networks](https://github.com/bingzhewei/geom-gcn/tree/master/new_data/wisconsin) |
+| ACM-Hete (r = 0.00) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.00.zip](https://drive.google.com/file/d/1UGC4n4Gg4SMsuAOUR2sdCKzbsBDjTpd8/view?usp=sharing) | [Dual Label-Guided Graph Refinement for Multi-View Graph Clustering](https://github.com/YwL-zhufeng/DuaLGR#datasets) |
+| ACM-Hete (r = 0.10) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.10.zip](https://drive.google.com/file/d/1ZpH1_tXShuR5SLfNllJNAdHDe5nC2Asv/view?usp=sharing) | [Dual Label-Guided Graph Refinement for Multi-View Graph Clustering](https://github.com/YwL-zhufeng/DuaLGR#datasets) |
+| ACM-Hete (r = 0.20) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.20.zip](https://drive.google.com/file/d/1_RmjhAAYlnIJIf6RdWkSQGYWFhSYdOTm/view?usp=sharing) | [Dual Label-Guided Graph Refinement for Multi-View Graph Clustering](https://github.com/YwL-zhufeng/DuaLGR#datasets) |
+| ACM-Hete (r = 0.30) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.30.zip](https://drive.google.com/file/d/1UQo8HfvxFXT8KxhSERBL5JBs11qBCsSY/view?usp=sharing) | [Dual Label-Guided Graph Refinement for Multi-View Graph Clustering](https://github.com/YwL-zhufeng/DuaLGR#datasets) |
+| ACM-Hete (r = 0.40) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.40.zip](https://drive.google.com/file/d/1IbviFFTus6UfrZhLEM6oENtc6xKuDA8q/view?usp=sharing) | [Dual Label-Guided Graph Refinement for Multi-View Graph Clustering](https://github.com/YwL-zhufeng/DuaLGR#datasets) |
+| ACM-Hete (r = 0.50) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.50.zip](https://drive.google.com/file/d/1Sbun-ptzRk1tgVfou3FyNNn59d7FvUtH/view?usp=sharing) | [Dual Label-Guided Graph Refinement for Multi-View Graph Clustering](https://github.com/YwL-zhufeng/DuaLGR#datasets) |
 
 <sup>*</sup> The original adjacency matrix is duplicated to form two inputs.
+
+MAG-5 is a subset of the ogbn-mag dataset provided by [OGB](https://ogb.stanford.edu/docs/nodeprop/#ogbn-mag).
 
 ## Citation
 
