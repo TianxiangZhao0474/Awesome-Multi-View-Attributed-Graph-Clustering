@@ -70,7 +70,7 @@ Multi-view Attributed graph clustering aims to partition a shared set of nodes i
 
 ## Datasets
 
-Download all datasets from [Google Drive](https://drive.google.com/drive/folders/1sXqvqqGtV3f0f5ER4Vx9sRWzniD4imX2?usp=drive_link), or download individual datasets using the links in the table below.
+Download all datasets from [Google Drive](https://drive.google.com/drive/folders/1sXqvqqGtV3f0f5ER4Vx9sRWzniD4imX2?usp=drive_link), or download individual datasets using the links in the table below. Dataset sources are provided in the **Reference** column. If you use these datasets, please cite the corresponding papers to acknowledge their contributions.
 
 | Dataset | Nodes | Features | Classes | Views | Download | Reference |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---|
