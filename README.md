@@ -1,18 +1,18 @@
-# Awesome Multi-View / Multi-Relational Graph Clustering
-A curated collection of [papers, code](#papers), and [datasets](#datasets) for multi-view / multi-relational graph clustering.
+# Awesome Multi-view Attributed Graph Clustering
+A curated collection of [papers, code](#papers), and [datasets](#datasets) for multi-view attributed graph clustering.
 
 This repository brings together representative and recent methods to help researchers explore the field and find relevant implementations. Any other interesting papers and codes are welcome. Any problems, please contact zhaotianxiang0474@163.com. If you find this collection useful, please consider giving it a star! ⭐ If you find our work helpful, please consider citing our papers listed in the [Citation](#citation). ❤️
 
 ---
 
-## What is Multi-View / Multi-Relational Graph Clustering?
+## What is Multi-view Attributed Graph Clustering?
 
-Multi-view graph clustering aims to partition a shared set of nodes into meaningful groups by jointly exploiting information from multiple graph views and node attributes, without using ground-truth labels for training. Different views capture complementary relationships or structural perspectives among the same nodes.
+Multi-view Attributed graph clustering aims to partition a shared set of nodes into meaningful groups by jointly exploiting information from multiple graph views and node attributes, without using ground-truth labels for training. Different views capture complementary relationships or structural perspectives among the same nodes.
 
 <p align="center">
   <img src="./assets/Multi-View  Multi-Relational.png"
        width="95%"
-       alt="Multi-Relational Graph Clustering">
+       alt="Multi-view Attributed Graph Clustering">
 </p>
 
 ---
