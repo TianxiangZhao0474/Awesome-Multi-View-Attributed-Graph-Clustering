@@ -47,7 +47,7 @@ This collection focuses on the multi-relational setting, where multiple graph st
 | 2021 | **Graph Filter-based Multi-view Attributed Graph Clustering (MvAGC)** | IJCAI | [Link](https://ijcai.org/proceedings/2021/375) | [Link](https://github.com/sckangz/MvAGC) |
 | 2020 | **One2Multi Graph Autoencoder for Multi-view Graph Clustering (O2MAC)** | WWW | [Link](https://doi.org/10.1145/3366423.3380079) | [Link](https://github.com/googlebaba/WWW2020-O2MAC) |
 
-### Other Related Papers
+### Other Related Methods
 
 | Year | Title | Venue | Paper | Code |
 |:---:|:---|:---:|:---:|:---:|
