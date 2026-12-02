@@ -7,7 +7,7 @@ This repository brings together representative and recent methods to help resear
 
 ## What is Multi-view Attributed Graph Clustering?
 
-Multi-view Attributed graph clustering aims to partition a shared set of nodes into meaningful groups by jointly exploiting information from multiple graph views and node attributes, without using ground-truth labels for training. Different views capture complementary relationships or structural perspectives among the same nodes.
+Multi-view attributed graph clustering aims to partition a set of nodes into meaningful groups by jointly exploiting information from multiple graph views and node attributes, without using ground-truth labels for training. Different views capture complementary relationships or structural perspectives among the nodes.
 
 <p align="center">
   <img src="./assets/Multi-View  Multi-Relational.png"
