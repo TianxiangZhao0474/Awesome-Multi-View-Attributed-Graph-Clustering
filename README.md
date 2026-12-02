@@ -75,7 +75,7 @@ Download all datasets from [Google Drive](https://drive.google.com/drive/folders
 | DBLP | 4,057 | 334 | 4 | 3 | [DBLP.zip](https://drive.google.com/file/d/16AhoMr9kiQiA3IxI7-96KheUTd-prwna/view?usp=sharing) | [Heterogeneous Graph Attention Network](https://github.com/Jhy1993/HAN#datasets) |
 | IMDB | 4,780 | 1,232 | 3 | 3 | [IMDB.zip](https://drive.google.com/file/d/1iC2dQHF7Jcp5KAVLAz8vVLqiU9Yxt9Re/view?usp=sharing) | [Heterogeneous Graph Attention Network](https://github.com/Jhy1993/HAN#datasets) |
 | Amazon | 7,621 | 2,000 | 4 | 3 | [Amazon.zip](https://drive.google.com/file/d/1i7l99nj-_5b-mb3DnAxyR9d26GsH86qO/view?usp=sharing) | [Unsupervised Attributed Multiplex Network Embedding](https://github.com/pcy1302/DMGI) |
-| MAG-5 | 16,097 | 128 | 5 | 2 | [MAG-5.zip](https://drive.google.com/file/d/1-MUioTWdlr7m9vpudpRj6hdSH4e2kVet/view?usp=sharing) | — |
+| MAG-5 | 16,097 | 128 | 5 | 2 | [MAG-5.zip](https://drive.google.com/file/d/1-MUioTWdlr7m9vpudpRj6hdSH4e2kVet/view?usp=sharing) | [OGB](https://ogb.stanford.edu/docs/nodeprop/#ogbn-mag) |
 | Texas | 183 | 1,703 | 5 | 2<sup>*</sup> | [Texas.zip](https://drive.google.com/file/d/1ASqFsnj9wics4iNHWibMM-jxbx9-0yon/view?usp=sharing) | [Geom-GCN: Geometric Graph Convolutional Networks](https://github.com/bingzhewei/geom-gcn/tree/master/new_data/texas) |
 | Chameleon | 2,277 | 2,325 | 5 | 2<sup>*</sup> | [Chameleon.zip](https://drive.google.com/file/d/1Sx2PdYChNo7KttNXiLuFyYeFaECzI2QC/view?usp=sharing) | [Geom-GCN: Geometric Graph Convolutional Networks](https://github.com/bingzhewei/geom-gcn/tree/master/new_data/chameleon) |
 | Wisconsin | 251 | 1,703 | 5 | 2<sup>*</sup> | [Wisconsin.zip](https://drive.google.com/file/d/17xGuvbl7wldQDSp9WA3XKiY_qVsHjaJM/view?usp=sharing) | [Geom-GCN: Geometric Graph Convolutional Networks](https://github.com/bingzhewei/geom-gcn/tree/master/new_data/wisconsin) |
@@ -87,8 +87,6 @@ Download all datasets from [Google Drive](https://drive.google.com/drive/folders
 | ACM-Hete (r = 0.50) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.50.zip](https://drive.google.com/file/d/1Sbun-ptzRk1tgVfou3FyNNn59d7FvUtH/view?usp=sharing) | [Dual Label-Guided Graph Refinement for Multi-View Graph Clustering](https://github.com/YwL-zhufeng/DuaLGR#datasets) |
 
 <sup>*</sup> The original adjacency matrix is duplicated to form two inputs.
-
-MAG-5 is a subset of the ogbn-mag dataset provided by [OGB](https://ogb.stanford.edu/docs/nodeprop/#ogbn-mag).
 
 ## Citation
 
