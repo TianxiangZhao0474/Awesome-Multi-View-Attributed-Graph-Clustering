@@ -65,7 +65,7 @@ Multi-view Attributed graph clustering aims to partition a shared set of nodes i
 
 | Year | Title | Venue | Paper | Code |
 |:----:|-------|:-----:|:-----:|:----:|
-| 2026 | **Adaptive virtual anchors for efficient and stable clustering over large multi-view attributed graphs (AVAC)** | IF | [Link](https://doi.org/10.1016/j.inffus.2026.104190) | - |
+| 2026 | **Adaptive virtual anchors for efficient and stable clustering over large multi-view attributed graphs (AVAC)** | Information Fusion | [Link](https://doi.org/10.1016/j.inffus.2026.104190) | - |
 | 2025 | **TOTF: Missing-Aware Encoders for Clustering on Multi-View Incomplete Attributed Graphs** | IJCAI | [Link](https://ijcai.org/proceedings/2025/340) | - |
 | 2025 | **Efficient Integration of Multi-View Attributed Graphs for Clustering and Embedding (SGLA / SGLA+)** | ICDE | [Link](https://doi.org/10.1109/ICDE65448.2025.00288) | [Link](https://github.com/CyanideCentral/SGLA) |
 | 2025 | **Multiview Fuzzy Clustering for Multilayer and Multiattribute Graphs (ITF-MVFC)** | IEEE TFUZZ | [Link](https://doi.org/10.1109/TFUZZ.2025.3597439) | - |
