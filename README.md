@@ -1,7 +1,7 @@
 # Awesome Multi-View / Multi-Relational Graph Clustering
 A curated collection of [papers, code](#papers), and [datasets](#datasets) for multi-view / multi-relational graph clustering.
 
-This repository brings together representative and recent methods to help researchers explore the field and find relevant implementations. Any other interesting papers and codes are welcome. Any problems, please contact zhaotianxiang0474@163.com.<br>. If you find this collection useful, please consider giving it a star! ⭐ If you find our work helpful, please consider citing our papers listed in the [Citation](#citation). ❤️
+This repository brings together representative and recent methods to help researchers explore the field and find relevant implementations. Any other interesting papers and codes are welcome. Any problems, please contact zhaotianxiang0474@163.com. If you find this collection useful, please consider giving it a star! ⭐ If you find our work helpful, please consider citing our papers listed in the [Citation](#citation). ❤️
 
 ---
 
