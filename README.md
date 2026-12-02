@@ -19,7 +19,7 @@ Multi-view Attributed graph clustering aims to partition a shared set of nodes i
 
 ## Papers
 
-### Multi-View / Multi-Relational Graph Clustering
+### Multi-View (Multi-Relational) Attributed Graph Clustering
 
 | Year | Title | Venue | Paper | Code |
 |:----:|-------|:-----:|:-----:|:----:|
@@ -50,6 +50,30 @@ Multi-view Attributed graph clustering aims to partition a shared set of nodes i
 | 2021 | **Multi-view Contrastive Graph Clustering (MCGC)** | NeurIPS | [Link](https://proceedings.neurips.cc/paper/2021/hash/10c66082c124f8afe3df4886f5e516e0-Abstract.html) | [Link](https://github.com/Panern/MCGC) |
 | 2021 | **Graph Filter-based Multi-view Attributed Graph Clustering (MvAGC)** | IJCAI | [Link](https://ijcai.org/proceedings/2021/375) | [Link](https://github.com/sckangz/MvAGC) |
 | 2020 | **One2Multi Graph Autoencoder for Multi-view Graph Clustering (O2MAC)** | WWW | [Link](https://doi.org/10.1145/3366423.3380079) | [Link](https://github.com/googlebaba/WWW2020-O2MAC) |
+
+### Multi-View (Multi-Attribute) Attributed Graph Clustering
+
+| Year | Title | Venue | Paper | Code |
+|:----:|-------|:-----:|:-----:|:----:|
+| 2026 | **Cross-Contrastive Clustering for Multimodal Attributed Graphs with Dual Graph Filtering (DGF)** | KDD | [Link](https://doi.org/10.1145/3770854.3780236) | [Link](https://github.com/HaoranZ99/DGF) |
+| 2026 | **Multi-view contrastive deep subspace clustering for attributed graph (MvCDSC)** | ESWA | [Link](https://doi.org/10.1016/j.eswa.2025.130921) | [Link](https://github.com/DHUDBlab/MvCDSC) |
+| 2025 | **Deep Multi-modal Graph Clustering via Graph Transformer Network (DMGC-GTN)** | AAAI | [Link](https://ojs.aaai.org/index.php/AAAI/article/view/32844) | - |
+| 2022 | **Self-Supervised Graph Convolutional Network for Multi-View Clustering (SGCMC)** | IEEE TMM | [Link](https://doi.org/10.1109/TMM.2021.3094296) | [Link](https://github.com/xdweixia/SGCMC) |
+| 2020 | **Multi-View Attribute Graph Convolution Networks for Clustering (MAGCN)** | IJCAI | [Link](https://www.ijcai.org/proceedings/2020/411) | [Link](https://github.com/IMKBLE/MAGCN) |
+
+### Multi-View (Multi-Attribute and Multi-Relational) Attributed Graph Clustering
+
+| Year | Title | Venue | Paper | Code |
+|:----:|-------|:-----:|:-----:|:----:|
+| 2026 | **Adaptive virtual anchors for efficient and stable clustering over large multi-view attributed graphs (AVAC)** | IF | [Link](https://doi.org/10.1016/j.inffus.2026.104190) | - |
+| 2025 | **TOTF: Missing-Aware Encoders for Clustering on Multi-View Incomplete Attributed Graphs** | IJCAI | [Link](https://ijcai.org/proceedings/2025/340) | - |
+| 2025 | **Efficient Integration of Multi-View Attributed Graphs for Clustering and Embedding (SGLA / SGLA+)** | ICDE | [Link](https://doi.org/10.1109/ICDE65448.2025.00288) | [Link](https://github.com/CyanideCentral/SGLA) |
+| 2025 | **Multiview Fuzzy Clustering for Multilayer and Multiattribute Graphs (ITF-MVFC)** | IEEE TFUZZ | [Link](https://doi.org/10.1109/TFUZZ.2025.3597439) | - |
+| 2023 | **Simultaneous Linear Multi-view Attributed Graph Representation Learning and Clustering (LMGEC)** | WSDM | [Link](https://doi.org/10.1145/3539597.3570367) | [Link](https://github.com/chakib401/LMGEC) |
+| 2023 | **Multi-View Attributed Graph Clustering (MAGC)** | IEEE TKDE | [Link](https://doi.org/10.1109/TKDE.2021.3101227) | [Link](https://github.com/sckangz/MAGC) |
+| 2022 | **Multi-view graph embedding clustering network: Joint self-supervision and block diagonal representation (MVGC)** | Neural Networks | [Link](https://doi.org/10.1016/j.neunet.2021.10.006) | [Link](https://github.com/xdweixia/NN-2022-MVGC) |
+| 2021 | **Multi-view Contrastive Graph Clustering (MCGC)** | NeurIPS | [Link](https://proceedings.neurips.cc/paper/2021/hash/10c66082c124f8afe3df4886f5e516e0-Abstract.html) | [Link](https://github.com/Panern/MCGC) |
+| 2021 | **Graph Filter-based Multi-view Attributed Graph Clustering (MvAGC)** | IJCAI | [Link](https://ijcai.org/proceedings/2021/375) | [Link](https://github.com/sckangz/MvAGC) |
 
 ### Other Related Methods
 
