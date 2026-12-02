@@ -25,7 +25,7 @@ This collection focuses on the multi-relational setting, where multiple graph st
 | 2025 | **Multi-View Graph Clustering via Node-Guided Contrastive Encoding (NGCE)** | ICML | [Link](https://proceedings.mlr.press/v267/ren25a.html) | [Link](https://github.com/Rirayh/NGCE) |
 | 2025 | **Learn from Global Rather Than Local: Consistent Context-Aware Representation Learning for Multi-View Graph Clustering (CCARL)** | IJCAI | [Link](https://ijcai.org/proceedings/2025/573) | - |
 | 2025 | **Graph Embedded Contrastive Learning for Multi-View Clustering (GMVC)** | IJCAI | [Link](https://ijcai.org/proceedings/2025/594) | [Link](https://github.com/SubmissionsIn/GMVC) |
-| 2025 | **TOTF: Missing-Aware Encoders for Clustering on Multi-View Incomplete Attributed Graphs** | IJCAI | [Link](https://ijcai.org/proceedings/2025/340) | [Link](https://anonymous.4open.science/r/TOTF-main) |
+| 2025 | **TOTF: Missing-Aware Encoders for Clustering on Multi-View Incomplete Attributed Graphs** | IJCAI | [Link](https://ijcai.org/proceedings/2025/340) | - |
 | 2025 | **Disentangling Homophily and Heterophily in Multimodal Graph Clustering (DMGC)** | ACM MM | [Link](https://doi.org/10.1145/3746027.3755631) | [Link](https://github.com/Uncnbb/DMGC) |
 | 2025 | **Efficient Integration of Multi-View Attributed Graphs for Clustering and Embedding (SGLA / SGLA+)** | ICDE | [Link](https://doi.org/10.1109/ICDE65448.2025.00288) | [Link](https://github.com/CyanideCentral/SGLA) |
 | 2025 | **Effective Clustering for Large Multi-Relational Graphs (DEMM / DEMM+)** | ACM SIGMOD | [Link](https://doi.org/10.1145/3769784) | [Link](https://github.com/HKBU-LAGAS/DEMM) |
