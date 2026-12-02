@@ -15,6 +15,8 @@ This collection focuses on the multi-relational setting, where multiple graph st
 
 ## Papers
 
+### Multi-View / Multi-Relational Graph Clustering
+
 | Year | Title | Venue | Paper | Code |
 |:----:|-------|:-----:|:-----:|:----:|
 | 2026 | **Deep Multi-view Graph Clustering via Attribute-aware Bidirectional Structural Refinement and Pseudo-label Guided Multi-level Fusion (APGC)** | ICML | [Link](https://proceedings.mlr.press/v306/wang26lf.html) | [Link](https://github.com/TianxiangZhao0474/APGC) |
