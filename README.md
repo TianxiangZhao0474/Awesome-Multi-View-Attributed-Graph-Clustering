@@ -1,7 +1,7 @@
 # Awesome Multi-View / Multi-Relational Graph Clustering
 A curated collection of [papers, code](#papers), and [datasets](#datasets) for multi-view / multi-relational graph clustering.
 
-This repository brings together representative and recent methods to help researchers explore the field and find relevant implementations. If you find this collection useful, please consider giving it a star! ⭐
+This repository brings together representative and recent methods to help researchers explore the field and find relevant implementations. If you find this collection useful, please consider giving it a star! ⭐ If you find our work helpful, please consider citing our papers listed in the [Citation](#citation). ❤️
 
 ---
 
@@ -87,3 +87,17 @@ Download all datasets from [Google Drive](https://drive.google.com/drive/folders
 | ACM-Hete (r = 0.50) | 3,025 | 1,870 | 3 | 2 | [acm_hete_r0.50.zip](https://drive.google.com/file/d/1Sbun-ptzRk1tgVfou3FyNNn59d7FvUtH/view?usp=sharing) |
 
 <sup>*</sup> The original adjacency matrix is duplicated to form two inputs.
+
+## Citation
+
+If you find our work helpful, please consider citing our papers. ❤️
+
+```bibtex
+@inproceedings{wang2026deep,
+title={Deep Multi-view Graph Clustering via Attribute-aware Bidirectional Structural Refinement and Pseudo-label Guided Multi-level Fusion},
+author={Wang, Youqing and Zhao, Tianxiang and Xin, Mengyuan and Su, Ye and Wang, Jiapu and Liu, Tengfei and Gao, Junbin and Guo, Jipeng},
+booktitle={ICML},
+year={2026},
+}
+
+```
