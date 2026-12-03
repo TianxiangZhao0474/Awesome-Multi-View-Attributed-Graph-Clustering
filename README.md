@@ -19,7 +19,7 @@ Multi-view attributed graph clustering aims to partition a set of nodes into mea
 
 ## Papers
 
-### Multi-View (Multi-Relational) Attributed Graph Clustering
+### Multi-view (Multi-relational) Attributed Graph Clustering
 
 | Year | Title | Venue | Paper | Code |
 |:----:|-------|:-----:|:-----:|:----:|
@@ -51,7 +51,7 @@ Multi-view attributed graph clustering aims to partition a set of nodes into mea
 | 2021 | **Graph Filter-based Multi-view Attributed Graph Clustering (MvAGC)** | IJCAI | [Link](https://ijcai.org/proceedings/2021/375) | [Link](https://github.com/sckangz/MvAGC) |
 | 2020 | **One2Multi Graph Autoencoder for Multi-view Graph Clustering (O2MAC)** | WWW | [Link](https://doi.org/10.1145/3366423.3380079) | [Link](https://github.com/googlebaba/WWW2020-O2MAC) |
 
-### Multi-View (Multi-Attribute) Attributed Graph Clustering
+### Multi-view (Multi-attribute) Attributed Graph Clustering
 
 | Year | Title | Venue | Paper | Code |
 |:----:|-------|:-----:|:-----:|:----:|
@@ -61,7 +61,7 @@ Multi-view attributed graph clustering aims to partition a set of nodes into mea
 | 2022 | **Self-Supervised Graph Convolutional Network for Multi-View Clustering (SGCMC)** | IEEE TMM | [Link](https://doi.org/10.1109/TMM.2021.3094296) | [Link](https://github.com/xdweixia/SGCMC) |
 | 2020 | **Multi-View Attribute Graph Convolution Networks for Clustering (MAGCN)** | IJCAI | [Link](https://www.ijcai.org/proceedings/2020/411) | [Link](https://github.com/IMKBLE/MAGCN) |
 
-### Multi-View (Multi-Attribute and Multi-Relational) Attributed Graph Clustering
+### Multi-view (Multi-attribute and Multi-relational) Attributed Graph Clustering
 
 | Year | Title | Venue | Paper | Code |
 |:----:|-------|:-----:|:-----:|:----:|
@@ -96,7 +96,7 @@ Multi-view attributed graph clustering aims to partition a set of nodes into mea
 
 Download all datasets from [Google Drive](https://drive.google.com/drive/folders/1sXqvqqGtV3f0f5ER4Vx9sRWzniD4imX2?usp=drive_link), or download individual datasets using the links in the table below. Dataset sources are provided in the **Reference** column. If you use these datasets, please cite the corresponding papers to acknowledge their contributions.
 
-### Multi-Relational Graph Datasets
+### Multi-relational Graph Datasets
 
 | Dataset | Nodes | Features | Classes | Views | Download | Reference |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---|
